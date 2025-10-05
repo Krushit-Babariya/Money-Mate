@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --primary-color: #3b82f6;
+  --primary-dark: #1d4ed8;
+  --primary-light: #60a5fa;
+  --secondary-color: #10b981;
+  --accent-color: #f59e0b;
+  --danger-color: #ef4444;
+  --warning-color: #f59e0b;
+  --success-color: #10b981;
+  --info-color: #06b6d4;
+  --dark-bg: #0f172a;
+  --dark-surface: #1e293b;
+  --dark-card: #334155;
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--text-primary);
+}
+
+.font-display {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.input-box {
+  @apply w-full flex justify-between gap-3 text-sm text-slate-700 bg-white/80 backdrop-blur-sm rounded-xl px-4 py-3 mb-4 mt-3 border border-slate-200/50 outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all duration-200;
+}
+
+.btn-primary {
+  @apply w-full text-sm font-semibold text-white bg-gradient-to-r from-blue-600 to-blue-700 shadow-lg shadow-blue-500/25 p-[12px] rounded-xl my-1 hover:from-blue-700 hover:to-blue-800 hover:shadow-blue-500/30 transform hover:scale-[1.02] transition-all duration-200;
+}
+
+.btn-secondary {
+  @apply w-full text-sm font-semibold text-blue-700 bg-blue-50 border border-blue-200 shadow-sm p-[12px] rounded-xl my-1 hover:bg-blue-100 hover:border-blue-300 transform hover:scale-[1.02] transition-all duration-200;
+}
+
+.card {
+  @apply bg-white/90 backdrop-blur-sm p-6 rounded-2xl shadow-xl border border-white/20;
+}
+
+.card-dark {
+  @apply bg-slate-800/90 backdrop-blur-sm p-6 rounded-2xl shadow-xl border border-slate-700/50 text-white;
+}
+
+.card-btn {
+  @apply flex items-center gap-3 text-sm font-medium text-slate-600 hover:text-blue-700 bg-slate-50 hover:bg-blue-50 px-4 py-2.5 rounded-xl border border-slate-200/50 cursor-pointer transition-all duration-200 hover:shadow-md;
+}
+
+.add-btn {
+  @apply flex items-center gap-2 text-sm font-semibold text-emerald-700 whitespace-nowrap bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-2.5 cursor-pointer hover:bg-emerald-100 hover:border-emerald-300 transition-all duration-200;
+}
+
+.add-btn-fill {
+  @apply text-white bg-gradient-to-r from-emerald-600 to-emerald-700 hover:from-emerald-700 hover:to-emerald-800;
+}
+
+.glass-effect {
+  @apply bg-white/10 backdrop-blur-md border border-white/20;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent;
+}
+
+.fintech-card {
+  @apply bg-white/98 backdrop-blur-sm rounded-2xl shadow-xl border border-slate-200/70 p-6 hover:shadow-2xl transition-all duration-300;
+}
+
+.fintech-button {
+  @apply bg-gradient-to-r from-blue-600 to-blue-700 text-white font-semibold px-6 py-3 rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200;
+}
